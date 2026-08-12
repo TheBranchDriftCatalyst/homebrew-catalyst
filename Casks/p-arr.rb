@@ -1,6 +1,6 @@
 cask "p-arr" do
-  version "1.3.0"
-  sha256 "ac755679026a1f42b46664d4ed3abe4cb4491494dce7aebba69564267a4ba460"
+  version "1.4.0"
+  sha256 "79be0f3daa30f7a3adc8f3c5bb9c1b07bb2aa4e15cda94727c90d1e2d48474f0"
 
   url "https://github.com/TheBranchDriftCatalyst/pr-widget/releases/download/v#{version}/P-Arr-#{version}.zip"
   name "P-Arr"
